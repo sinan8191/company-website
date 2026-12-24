@@ -13,7 +13,7 @@ pipeline {
         DOCKERHUB_USERNAME = 'sinan2004'
         DOCKERHUB_REPOSITORY = 'company-website'
         DOCKERHUB_CREDENTIAL_ID = 'DOCKERHUB_CREDENTIAL_ID'
-        GITHUB_REPOSITORY_URL = 'GITHUB_REPOSITORY_URL'
+        GITHUB_REPOSITORY_URL = 'https://github.com/sinan8191/company-website.git'
 
         IMAGE_NAME = "${DOCKERHUB_USERNAME}/${DOCKERHUB_REPOSITORY}"
         IMAGE_TAG = 'latest'
